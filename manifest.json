@@ -1,13 +1,13 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "assets": [
     {
       "name": "2fa-secrets-x86_64-unknown-linux-gnu.tar.gz",
-      "url": "https://github.com/yllada/2fa-secrets-releases/releases/download/v0.1.1/2fa-secrets-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "6a767a000b779da158bb37a152914c3b8d397defe205b90989d312c0e8bd76d8",
-      "signature": "LzbEtZ6Gy80npwe0w7nG4sHmlHUuhXHpV4c5c7i8AR1JjX+gK4D6cndOVs1dwfQZRHw/GRj/sDM0qAnfQUh/Cw==",
-      "size": 23676492
+      "url": "https://github.com/yllada/2fa-secrets-releases/releases/download/v0.1.2/2fa-secrets-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "aae45a7e0337f9ffe4f4709c0c550b263ae43920bf1a059817af37c4e7ededeb",
+      "signature": "h3jUSGJasnG13KsG2OikaJtRjqBOY602ti1hj6BA4SK+Y6uEvqW56WGuryOezuTCvk5kVaJKQm5CViBAPea1Aw==",
+      "size": 23703963
     }
   ],
-  "signature": "x4/Vwgkh3lptG40BM2OI5zCuLnUKJMkIS6beYBkgvWNTlVluckftJbCZSYQOJW5fUIRFC6lS1Nk/O/8Ghp2LBw=="
+  "signature": "pQMavB1vAuwOcp3VhMY7S/r7tVfPk3aMx7Bp1d3zyWEtLcbnkrR0K2ca8QObgcvHXcPo7iaW+gTCMrZM55+XAA=="
 }
